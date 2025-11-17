@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.unijena.bioinf.dm2024.grp4.alignment.algo.aufgaben.aufgabe2" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-01-20T04:41:01" hostname="DESKTOP-9QRMFU4" time="8.635">
+  <properties/>
+  <testcase name="nr3()" classname="de.unijena.bioinf.dm2024.grp4.alignment.algo.aufgaben.aufgabe2" time="8.635"/>
+  <system-out><![CDATA[CAG
+CAG
+CAG
+CAG
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'de.unijena.bioinf.dm2024.grp4'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    //implementation('de.unijena.bioinf.dm2024.grp4:exact-search:1.0-SNAPSHOT')
+    implementation(files("libs/exact-search-1.0-SNAPSHOT.jar"))
+    implementation 'info.picocli:picocli:4.6.1'
+}
+
+jar {
+    manifest {
+        attributes(
+                'Main-Class': 'de.unijena.bioinf.dm2024.grp4.alignment.cli.Commandlineinterface2'
+        )
+    }
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+}
+
+
+test {
+    useJUnitPlatform()
+}
+
+application {
+    mainClass = 'de.unijena.bioinf.dm2024.grp4.alignment.cli.Commandlineinterface2'
+}
+
+
+
